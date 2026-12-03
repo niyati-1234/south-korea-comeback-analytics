@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12
+plotly>=5.18
+streamlit>=1.30
+nbformat>=5.9
+ipykernel>=6.25

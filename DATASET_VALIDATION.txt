@@ -1,0 +1,5 @@
+Source file inspected: Atlantic_South_Korea.csv
+Shape: 27,800 rows x 10 columns
+Columns: date, position, song, artist, popularity, duration_ms, album_type, total_tracks, is_explicit, album_cover_url
+Missing cells: 0
+Exact duplicate rows: 16
