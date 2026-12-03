@@ -1,39 +1,67 @@
-# South Korea Comeback Momentum Analytics
+# South Korea Comeback Momentum & Fandom Intensity Analytics
 
-## Project files
-- `South_Korea_Comeback_Analysis.ipynb` — full notebook workflow.
-- `streamlit_app.py` — interactive dashboard.
-- `Atlantic_South_Korea.csv` — source dataset supplied for this project.
-- `requirements.txt` — dependencies.
+### Understanding Music Chart Comebacks, Song Sustainability, and Playlist Trends Through Data Analytics
 
-## Run locally
-1. Install Python 3.10+.
-2. Open a terminal in this project folder.
-3. Create and activate a virtual environment (recommended).
-4. Install packages:
-   `pip install -r requirements.txt`
-5. Open the notebook:
-   `jupyter notebook South_Korea_Comeback_Analysis.ipynb`
-6. Run the dashboard:
-   `streamlit run streamlit_app.py`
+## Project Overview
 
-## Deploy with Streamlit Community Cloud
-1. Create a GitHub repository and upload all four project files.
-2. Open Streamlit Community Cloud and connect the repository.
-3. Select `streamlit_app.py` as the app's main file.
-4. Deploy. The app reads `Atlantic_South_Korea.csv` from the same repository folder.
-5. If you update the CSV or app, commit and push the changes to GitHub; Streamlit Cloud will rebuild the app.
+This project explores the performance patterns of songs featured in the South Korea Top 50 playlist, focusing on chart re-entries, comeback momentum, song sustainability, and fandom intensity indicators.
 
-## Analytical definitions and limitations
-- A chart stint is a continuous run of appearances on consecutive observed playlist dates.
-- A re-entry occurs when a song returns after at least one observed playlist date where it was absent.
-- Rank jump = previous stint final observed rank minus new entry rank; positive means improvement.
-- Rank recovery speed = rank jump divided by days absent (minimum denominator one).
-- Popularity change = current entry popularity minus previous stint final observed popularity popularity.
-- Peak rank is the best observed rank during the first seven calendar days of a stint.
-- Retention days counts observed playlist dates in that stint.
-- Album comeback advantage index = mean album-track momentum minus mean single momentum.
-- Momentum score is a relative min-max composite of rank jump and popularity change among re-entry events.
-- Fandom intensity proxy weights re-entry frequency (45%), average momentum (35%), and average retention (20%), each percentile-ranked across songs.
+Using Python and interactive data visualization, the project transforms raw playlist data into meaningful insights about how songs return to the charts, maintain their positions, and demonstrate renewed popularity.
 
-The data does not include direct fan engagement, campaign exposure, social activity, or event calendars. Do not claim that fandom activity caused a re-entry. Treat results as descriptive playlist analytics.
+## Why We Built This Project
+
+Music charts are constantly changing, and a song's success is not always limited to its initial release or first appearance.
+
+We developed this project to understand what happens when songs disappear from a chart and make a comeback. The objective is to explore whether returning songs demonstrate stronger momentum, improved rankings, or sustained playlist presence.
+
+The project also aims to demonstrate how data analytics can uncover meaningful patterns in the music industry and turn raw data into insights that support informed decision-making.
+
+## Key Project Contributions
+
+- Identified continuous chart appearances and song re-entry patterns.
+- Analyzed comeback momentum through ranking improvements and popularity changes.
+- Evaluated song sustainability through chart retention and ranking trends.
+- Compared first-time chart entries with returning songs.
+- Developed a comparative fandom intensity proxy using re-entry frequency, momentum, and retention.
+- Created an interactive Streamlit dashboard to communicate findings through visual analytics.
+
+## Tools & Technologies
+
+**Python | Pandas | NumPy | Matplotlib | Seaborn | Plotly | Jupyter Notebook | Streamlit | GitHub**
+
+## Data Sources
+
+- **Primary dataset:** Atlantic South Korea Top 50 playlist dataset supplied for this project (`Atlantic_South_Korea.csv`).
+- **Technical resources:** Official Python, Pandas, Matplotlib, Plotly, and Streamlit documentation used as references for analysis and dashboard development.
+
+No independent fan-engagement, social-media, promotional campaign, or event data was incorporated.
+
+## Project Deliverables
+
+1. **Exploratory Analysis:** A Jupyter Notebook containing the complete data preparation, analysis, and visualization workflow.
+2. **Interactive Dashboard:** A Streamlit application presenting the project's key findings and analytical comparisons.
+3. **Reproducible Project Setup:** A requirements file documenting the Python dependencies.
+
+## Future Impact & Scope
+
+This project provides a foundation for more advanced music industry analytics. With access to additional datasets, future development could include:
+
+- Integrating streaming and listener engagement metrics.
+- Studying social media trends and promotional campaign exposure.
+- Comparing comeback patterns across different countries and music markets.
+- Developing predictive models for chart re-entry and song longevity.
+- Exploring relationships between promotional events and playlist performance.
+
+These extensions could help music analysts, record labels, artists, and marketing teams better understand audience trends and music performance.
+
+## Motivation & Learning Outcome
+
+The motivation behind this project was to apply practical data analytics skills to a real-world entertainment industry use case.
+
+It demonstrates how data cleaning, exploratory analysis, analytical techniques, and interactive dashboards can work together to solve an industry-focused problem.
+
+Beyond technical implementation, this project reflects the importance of curiosity, analytical thinking, and data-driven storytelling in transforming information into actionable insights.
+
+## Important Analytical Note
+
+The fandom intensity measure is a comparative analytical proxy based on playlist re-entry frequency, momentum, and retention. It does not directly measure fan engagement or establish that fandom activity caused a song's chart comeback.
